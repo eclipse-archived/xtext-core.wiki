@@ -1,4 +1,4 @@
-Since 2.11 Xtext supports the [Language Server Protocol](https://github.com/Microsoft/language-server-protocol). The actual implementation is based on the [ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi) Java binding, see [this blog post](http://typefox.io/using-the-language-server-protocol-in-java) for more information.
+Since 2.11 Xtext supports the [Language Server Protocol](https://github.com/Microsoft/language-server-protocol). The actual implementation is based on the [ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi) Java binding, see [this blog post](http://typefox.io/the-language-server-protocol-in-java) for more information.
 
 The protocol is supported by the editors [listed here](https://github.com/Microsoft/vscode-languageserver-protocol/wiki/Protocol-Implementations#editors-ides-supporting-the-protocol).
 
